@@ -3,6 +3,8 @@
 Deterministic sub-5ms firewall catching Node `vm`/`vm2` prototype breakouts, Python `__subclasses__`/`ctypes` RCE, exposed `/var/run/docker.sock` & `--privileged` mounts, cloud metadata `169.254.169.254` SSRF, `/proc/self/environ` credential harvesting, fork bombs, and unrestricted egress in untrusted LLM code & sandbox runner configs.
 
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/sandboxguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/sandboxguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-sandboxguard-x402-8a398135/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-sandboxguard-x402-8a398135)
+
 
 ## Links
 
