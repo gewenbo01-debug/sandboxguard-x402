@@ -1,0 +1,32 @@
+{
+  "name": "sandboxguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms AI Code-Execution & Agent Sandbox Escape Firewall catching Node vm2 prototype breakouts, Python __subclasses__ RCE, Docker socket mounts, 169.254.169.254 SSRF & fork bombs via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "sandboxguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "ai-sandbox-security",
+    "code-execution-firewall",
+    "vm2-escape",
+    "docker-socket-security",
+    "e2b-sandbox",
+    "modal-sandbox",
+    "python-sandbox-escape",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
